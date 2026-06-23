@@ -1,0 +1,9 @@
+com\travelcorp\api\controller\TravelController.class
+com\travelcorp\api\repository\TravelRepository.class
+com\travelcorp\api\dto\StatusUpdateDTO.class
+com\travelcorp\api\service\TravelService.class
+com\travelcorp\api\dto\TravelRequestDTO.class
+com\travelcorp\api\model\Travel.class
+com\travelcorp\api\model\TravelStatus.class
+com\travelcorp\api\dto\TravelResponseDTO.class
+com\travelcorp\api\TravelCorpApplication.class
